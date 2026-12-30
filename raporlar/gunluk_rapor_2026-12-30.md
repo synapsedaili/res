@@ -1,0 +1,9 @@
+# Daily Deep Web AI Data Mining Report (Raw Data Fallback)
+**Date:** 30.12.2026
+**Topic:** Niche open-source datasets for specialized industries
+
+QUERY: undiscovered data marketplace 2026 | TITLE: The state of the alternative data market in 2026 - neudata.co | BODY: Our latest analysis estimates that investment managers spent approximately $2.8bn on alternative data in 2025. Using Neudata platform analytics and buyer survey insights, we assess how spending is evolving by dataset type, geography and use case. We also examine whether the rapid rise of AI is translating into real revenue growth for data vendors.
+QUERY: undiscovered data marketplace 2026 | TITLE: The Future of Alternative and Market Data | 2026 | BODY: Buyers and sellers of alternative data and market data share insight on what's next for the industry in The Future of Alternative and Market Data 2026.
+QUERY: undiscovered data marketplace 2026 | TITLE: Top 15 Data Marketplaces of 2026: Best Platforms Ranked | BODY: Explore the top data marketplaces of 2026. Compare features, pricing, and compliance to find the best platform for buying or selling datasets today.
+QUERY: undiscovered data marketplace 2026 | TITLE: The state of the alternative data market in 2026 | Report | BODY: Neudata's latest annual report, 'The state of the alternative data market in 2026', uses Neudata platform analytics and buyer survey insights to assess how spending is evolving by dataset type, geography and use case.
+QUERY: undiscovered data marketplace 2026 | TITLE: Best Alternative Data Marketplaces 2026: 11 Compared | BODY: Compare 11 alternative data marketplaces on who pays, trials, diligence material, delivery and lock-in. Verified October 2026. No paid placements.
